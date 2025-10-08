@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Main quiz container -->
+  <div class="quiz-container">
+    <!-- Quiz title -->
+    <h1 class="quiz-title">Interactive Quiz Challenge</h1>
+    <!-- Category selection section (shown before quiz starts) -->
+    <div id="category-section" class="category-section">
+      <h2 class="category-title">Choose a Category to Start</h2>
+      <div class="category-buttons">
+        <button class="category-btn" data-category="Indian_History">🗺️ Indian History</button>
+        <button class="category-btn" data-category="EOI">🌐 Evolution of the Internet</button>
+        <button class="category-btn" data-category="Business">💼 Business & Finance</button>
+      </div>
+    </div>
+    <!-- Quiz question and options section (hidden until category is chosen) -->
+    <div id="question-section" style="display:none;">
+      <p id="question-text"></p>
+      <ul id="options-list"></ul>
+      <p id="feedback" class="feedback"></p>
+    </div>
+    <!-- Quiz control buttons (hidden until category is chosen) -->
+    <div class="button-group" id="quiz-buttons" style="display:none;">
+      <button id="check-btn">Check Answer</button>
+      <button id="next-btn">Next</button>
+      <button id="submit-btn">Submit</button>
+    </div>
+    <!-- Quiz result display -->
+    <div id="result" class="result"></div>
+  </div>
+    <!-- In-page warning banner for data/validation issues -->
+    <div id="page-warning" style="display:none;margin-top:12px;padding:10px;border-radius:6px;background:#fff3cd;color:#856404;border:1px solid #ffeeba;"></div>
+  <!-- Link to main quiz logic -->
+  <script src="script.js"></script>
+</body>
+</html>
